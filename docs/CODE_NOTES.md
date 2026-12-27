@@ -306,7 +306,7 @@ Function-level comments and docstrings for `code/business_entity_resolution/src/
 **(module)**
 - _(docstring)_ Build the submission packages (D-013).
   
-    submissions/{tag}_code.zip                     code only (per-submission snapshot, CLAUDE.md)
+    submissions/{tag}_code.zip                     code only (per-submission snapshot)
     submissions/{tag}/{team}_submission.zip        final package, layout from the problem README:
       output/matching_results.tsv, output/candidate_pairs.tsv
       code/business_entity_resolution/{src/, README.md, requirements.txt}
