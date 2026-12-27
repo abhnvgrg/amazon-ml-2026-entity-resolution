@@ -22,6 +22,6 @@ __pycache__/
 .DS_Store
 
 # --- Local-only files (not part of the public repo) ---
-/CLAUDE.md
+/CL*.md
 /COMMENTS.md
 /utils/validate_submission.py
